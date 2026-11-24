@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Evidencia de la práctica PR03: Operación narcos: expediente Kowhai, portafolio de Ciberseguridad de Manuel Eduardo Hernández Gaytán, UPSLP."
+  >
+
+  <title>PR03 - Operación narcos: expediente Kowhai. | Portafolio de Ciberseguridad</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <canvas id="matrix-rain" aria-hidden="true"></canvas>
+
+  <!-- Barra de navegación -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navegación principal">
+
+      <a class="brand" href="index.html" aria-label="Ir al inicio">
+        <span class="brand-symbol">>_</span>
+        <span class="brand-text">MHG<span>.sec</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="mainMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="mainMenu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+        <li><a href="evidencias.html" class="active-link">Evidencias</a></li>
+        <li><a href="road-to-hall-of-fame.html" class="nav-hof">Road to Hall of Fame</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO DEL LABORATORIO ============ -->
+    <section class="evidence-hero section">
+      <div class="container">
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          PR03 · Investigación Forense Digital
+        </p>
+        <h1 class="evidence-title">PR03 - Operación narcos: expediente Kowhai.</h1>
+        <p class="evidence-subtitle">
+          Análisis pericial forense en Autopsy sobre la imagen de disco Narcos-1 del caso vinculado a Steve Kowhai
+          (escenario 2019 Narcos de Digital Corpora).
+        </p>
+
+        <div class="hof-meta">
+          <span class="hof-meta-pill">
+            <span class="pill-dot"></span>
+            Forense de Discos (Autopsy)
+          </span>
+          <span class="hof-meta-pill cyan">
+            <span class="pill-dot cyan"></span>
+            PR03 · Expediente Kowhai
+          </span>
+          <span class="hof-meta-pill">Completado ✓</span>
+          <span class="hof-meta-pill">UPSLP</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DESCRIPCIÓN SENCILLA ============ -->
+    <section class="section" id="descripcion">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Resumen general</p>
+            <h2>¿En qué consistió la práctica?</h2>
+          </div>
+          <p class="section-intro">
+            Extracción, identificación e interpretación de evidencia digital en la imagen Narcos-1 para determinar
+            qué actividades pueden demostrarse a partir del disco del equipo asociado a Steve Kowhai.
+          </p>
+        </div>
+
+        <div class="presentation-grid">
+          <div class="presentation-card">
+            <div class="card-icon" aria-hidden="true">◈</div>
+            <h3>Contexto del Caso</h3>
+            <p>
+              Investigación forense sobre la computadora de escritorio vinculada a Steve Kowhai (SK-DESKTOP, perfil Users\Steve)
+              tras operativos en Wellington, Eastbourne y Petone.
+            </p>
+          </div>
+
+          <div class="presentation-card">
+            <div class="card-icon" aria-hidden="true">⌘</div>
+            <h3>Proceso en Autopsy</h3>
+            <p>
+              Verificación de integridad e hashes, revisión de sistema operativo y navegación, extracción de metadatos de archivos,
+              Discord, ActivitiesCache.db y herramientas en Downloads.
+            </p>
+          </div>
+
+          <div class="presentation-card">
+            <div class="card-icon" aria-hidden="true">◷</div>
+            <h3>Entregables</h3>
+            <p>
+              Reporte completo en formato PDF con evidencias de extracción e identificación y análisis interpretativo
+              fundamentado en indicios del disco.
+            </p>
+          </div>
+        </div>
+
+        <div class="note-callout" style="margin-top:30px;">
+          <strong>Nota académica —</strong> Práctica desarrollada por Manuel Eduardo Hernández Gaytán (Matrícula: 181850) para la carrera de Ingeniería en
+          Tecnologías de la Información en la Universidad Politécnica de San Luis Potosí.
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ REPORTE TÉCNICO EN PDF ============ -->
+    <section class="section section-alt" id="reporte-pdf">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Documentación 01</p>
+            <h2>Reporte de la Práctica</h2>
+          </div>
+          <p class="section-intro">
+            Documento completo en formato PDF con la resolución de la Parte I y la Parte II de la práctica PR03.
+          </p>
+        </div>
+
+        <div class="report-download">
+          <div class="report-download-text">
+            <div class="card-icon" aria-hidden="true">▤</div>
+            <h3>Hernández Gaytan Manuel Eduardo PR03.pdf</h3>
+            <p>Informe completo en formato PDF con capturas de pantalla en Autopsy y análisis forense.</p>
+          </div>
+          <a
+            href="Hernández Gaytan Manuel Eduardo PR03.pdf"
+            download
+            class="btn-download-hof"
+          >
+            Descargar Reporte PDF
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="pdf-viewer">
+          <object
+            data="Hernández Gaytan Manuel Eduardo PR03.pdf"
+            type="application/pdf"
+            width="100%"
+            height="780"
+          >
+            <div class="iframe-placeholder">
+              <span class="placeholder-icon" aria-hidden="true">▤</span>
+              <strong>No se pudo mostrar el visor de PDF</strong>
+              <small>
+                Tu navegador no soporta la vista previa integrada.
+                Usa el botón de descarga para abrir el documento.
+              </small>
+            </div>
+          </object>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ REFERENCIAS BIBLIOGRÁFICAS ============ -->
+    <section class="section" id="referencias">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Referencias académicas</p>
+            <h2>Fuentes y Corpus Forense</h2>
+          </div>
+          <p class="section-intro">
+            Referencias obligatorias correspondientes al uso de conjuntos de datos estandarizados y al escenario de evidencia analizado.
+          </p>
+        </div>
+
+        <div class="presentation-grid">
+          <div class="presentation-card">
+            <div class="card-icon" aria-hidden="true">§</div>
+            <h3>Corpus Forense Estandarizado</h3>
+            <p>
+              Garfinkel, Farrell, Roussev y Dinolt. (2009). Bringing Science to Digital Forensics with Standardized Forensic Corpora. Digital Forensic Research Workshop (DFRWS), Montreal, Canadá.
+              <a href="https://simson.net/clips/academic/2009.DFRWS.Corpora.pdf" target="_blank" rel="noopener noreferrer">2009.DFRWS.Corpora.pdf ↗</a>
+            </p>
+          </div>
+
+          <div class="presentation-card">
+            <div class="card-icon" aria-hidden="true">◈</div>
+            <h3>Escenario de Evidencia</h3>
+            <p>
+              Escenario 2019 Narcos de Digital Corpora (imagen forense Narcos-1 / expediente Kowhai).
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ NAVEGACIÓN INFERIOR ============ -->
+    <section class="section section-alt" id="volver">
+      <div class="container contact-box">
+        <div>
+          <p class="section-label">Ruta de aprendizaje</p>
+          <h2>Sigue explorando la ruta</h2>
+          <p>Regresa al mapa completo de las actividades y evidencias del portafolio.</p>
+        </div>
+
+        <a class="button button-primary" href="evidencias.html">
+          Ver Evidencias
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>
+        © <span id="currentYear"></span> Manuel Eduardo Hernández Gaytán.
+        Portafolio académico de Ciberseguridad — UPSLP.
+      </p>
+
+      <span class="ssl-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5l-8-3Z"/>
+          <path d="m9 12 2 2 4-4"/>
+        </svg>
+        HTTPS — Sitio Seguro y Certificado (SSL)
+      </span>
+
+      <a
+        href="https://github.com/Manuel181850"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        github.com/Manuel181850 ↗
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
